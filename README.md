@@ -1,1 +1,1 @@
-# ghanadaart---photography
+# ghanadaart-photography
